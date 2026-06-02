@@ -1,0 +1,5 @@
+{
+  "/page": "app/page.js",
+  "/api/assets/route": "app/api/assets/route.js",
+  "/api/ask/route": "app/api/ask/route.js"
+}
