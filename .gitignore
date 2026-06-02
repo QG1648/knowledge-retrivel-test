@@ -1,8 +1,10 @@
 node_modules/
 .next/
 dist/
-build/
 .env
 .env.local
+*.sqlite
 *.log
+.vscode/
 .DS_Store
+Thumbs.db
